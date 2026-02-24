@@ -1,0 +1,5 @@
+{
+  "name": "Advanced Stock Management System",
+  "description": "A comprehensive inventory tracking solution with role-based access control, specialized unit handling for plates and pipes, and Gemini-powered stock analysis.",
+  "requestFramePermissions": []
+}
